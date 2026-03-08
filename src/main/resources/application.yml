@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.coordinate: DEBUG
+
+spring:
+  jackson:
+    serialization:
+      indent_output: true
